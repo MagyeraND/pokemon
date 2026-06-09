@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="details-container">
+        <a href="index.html" class="back-btn">← Back to Gallery</a>
+        
+        <div id="detail-card" class="detail-card">
+            <p>Loading Pokémon details...</p>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        // Since both pages share app.js, we trigger the details logic specifically here
+        window.addEventListener('DOMContentLoaded', loadDetailsPage);
+    </script>
+</body>
+</html>
